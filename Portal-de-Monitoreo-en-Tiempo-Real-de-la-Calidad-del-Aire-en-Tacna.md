@@ -60,7 +60,6 @@ El costo de desarrollo del sistema incluirá:
 - **Infraestructura tecnológica**: Costo de servidores, almacenamiento en la nube (si es necesario) y servicios de alojamiento web.
 - **Costos de personal**: Desarrollo del software, pruebas, implementación y capacitación.
   
-El costo total de desarrollo es estimado en $5000 USD, y el costo mensual de mantenimiento y hosting es de aproximadamente $100 USD.
 
 ### 3.3 Licenciamiento e instalación
 El sistema será licenciado bajo una licencia propietaria para garantizar que el código fuente no sea modificado sin autorización. La instalación se realizará en servidores internos de la institución educativa, con un plan de respaldo para garantizar la seguridad de los datos. El sistema estará disponible tanto para uso interno como externo, según los permisos establecidos por la institución.
